@@ -1,0 +1,14 @@
+E:\Calculadora\bin\Debug\net9.0\Calculadora.exe
+E:\Calculadora\bin\Debug\net9.0\Calculadora.deps.json
+E:\Calculadora\bin\Debug\net9.0\Calculadora.runtimeconfig.json
+E:\Calculadora\bin\Debug\net9.0\Calculadora.dll
+E:\Calculadora\bin\Debug\net9.0\Calculadora.pdb
+E:\Calculadora\obj\Debug\net9.0\Calculadora.GeneratedMSBuildEditorConfig.editorconfig
+E:\Calculadora\obj\Debug\net9.0\Calculadora.AssemblyInfoInputs.cache
+E:\Calculadora\obj\Debug\net9.0\Calculadora.AssemblyInfo.cs
+E:\Calculadora\obj\Debug\net9.0\Calculadora.csproj.CoreCompileInputs.cache
+E:\Calculadora\obj\Debug\net9.0\Calculadora.dll
+E:\Calculadora\obj\Debug\net9.0\refint\Calculadora.dll
+E:\Calculadora\obj\Debug\net9.0\Calculadora.pdb
+E:\Calculadora\obj\Debug\net9.0\Calculadora.genruntimeconfig.cache
+E:\Calculadora\obj\Debug\net9.0\ref\Calculadora.dll
